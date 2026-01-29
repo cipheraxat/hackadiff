@@ -1,0 +1,14 @@
+Django>=4.2
+djangorestframework>=3.14
+psycopg2-binary>=2.9
+azure-storage-blob>=12.19
+azure-cognitiveservices-vision-computervision>=0.9
+azure-identity>=1.15
+langchain>=0.1
+openai>=1.12
+djangorestframework>=3.14
+django-cors-headers>=4.0
+PyPDF2>=3.0
+# spacy>=3.7  # Removed due to Python 3.14 compatibility issues
+# For fraud detection, perhaps use Azure AI or custom
+# For now, basic

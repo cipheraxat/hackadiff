@@ -1,0 +1,167 @@
+[
+  {
+    "name": "Rajesh Kumar",
+    "email": "rajesh.kumar@ineligible.com",
+    "phone": "+91-9000000001",
+    "age": 18,
+    "skills": "Python, Django",
+    "address": "Kolkata, West Bengal, India",
+    "twelfth_pass": true,
+    "family_income": 150000.00,
+    "not_working": true
+  },
+  {
+    "name": "Meera Joshi",
+    "email": "meera.joshi@ineligible.com",
+    "phone": "+91-9000000002",
+    "age": 25,
+    "skills": "Java, Spring",
+    "address": "Pune, Maharashtra, India",
+    "twelfth_pass": true,
+    "family_income": 200000.00,
+    "not_working": true
+  },
+  {
+    "name": "Suresh Patel",
+    "email": "suresh.patel@ineligible.com",
+    "phone": "+91-9000000003",
+    "age": 22,
+    "skills": "C++, Data Structures",
+    "address": "Surat, Gujarat, India",
+    "twelfth_pass": false,
+    "family_income": 180000.00,
+    "not_working": true
+  },
+  {
+    "name": "Kavita Singh",
+    "email": "kavita.singh@ineligible.com",
+    "phone": "+91-9000000004",
+    "age": 21,
+    "skills": "JavaScript, React",
+    "address": "Jaipur, Rajasthan, India",
+    "twelfth_pass": true,
+    "family_income": 350000.00,
+    "not_working": true
+  },
+  {
+    "name": "Arun Sharma",
+    "email": "arun.sharma@ineligible.com",
+    "phone": "+91-9000000005",
+    "age": 23,
+    "skills": "SQL, Database Management",
+    "address": "Chennai, Tamil Nadu, India",
+    "twelfth_pass": true,
+    "family_income": 250000.00,
+    "not_working": false
+  },
+  {
+    "name": "Poonam Gupta",
+    "email": "poonam.gupta@ineligible.com",
+    "phone": "+91-9000000006",
+    "age": 19,
+    "skills": "HTML, CSS",
+    "address": "Lucknow, Uttar Pradesh, India",
+    "twelfth_pass": false,
+    "family_income": 120000.00,
+    "not_working": true
+  },
+  {
+    "name": "Vijay Rao",
+    "email": "vijay.rao@ineligible.com",
+    "phone": "+91-9000000007",
+    "age": 24,
+    "skills": "Machine Learning, Python",
+    "address": "Hyderabad, Telangana, India",
+    "twelfth_pass": true,
+    "family_income": 400000.00,
+    "not_working": false
+  },
+  {
+    "name": "Anjali Desai",
+    "email": "anjali.desai@ineligible.com",
+    "phone": "+91-9000000008",
+    "age": 20,
+    "skills": "Node.js, Express",
+    "address": "Vadodara, Gujarat, India",
+    "twelfth_pass": false,
+    "family_income": 320000.00,
+    "not_working": true
+  },
+  {
+    "name": "Ravi Kumar",
+    "email": "ravi.kumar@ineligible.com",
+    "phone": "+91-9000000009",
+    "age": 24,
+    "skills": "Android Development",
+    "address": "Indore, Madhya Pradesh, India",
+    "twelfth_pass": true,
+    "family_income": 280000.00,
+    "not_working": false
+  },
+  {
+    "name": "Sunita Verma",
+    "email": "sunita.verma@ineligible.com",
+    "phone": "+91-9000000010",
+    "age": 22,
+    "skills": "Graphic Design",
+    "address": "Bhopal, Madhya Pradesh, India",
+    "twelfth_pass": true,
+    "family_income": 450000.00,
+    "not_working": true
+  },
+  {
+    "name": "Mohan Lal",
+    "email": "mohan.lal@ineligible.com",
+    "phone": "+91-9000000011",
+    "age": 19,
+    "skills": "PHP, MySQL",
+    "address": "Patna, Bihar, India",
+    "twelfth_pass": false,
+    "family_income": 380000.00,
+    "not_working": false
+  },
+  {
+    "name": "Rekha Nair",
+    "email": "rekha.nair@ineligible.com",
+    "phone": "+91-9000000012",
+    "age": 23,
+    "skills": "iOS Development",
+    "address": "Kochi, Kerala, India",
+    "twelfth_pass": true,
+    "family_income": 150000.00,
+    "not_working": false
+  },
+  {
+    "name": "Deepak Jain",
+    "email": "deepak.jain@ineligible.com",
+    "phone": "+91-9000000013",
+    "age": 22,
+    "skills": "DevOps, AWS",
+    "address": "Nagpur, Maharashtra, India",
+    "twelfth_pass": false,
+    "family_income": 420000.00,
+    "not_working": true
+  },
+  {
+    "name": "Priya Iyer",
+    "email": "priya.iyer@ineligible.com",
+    "phone": "+91-9000000014",
+    "age": 25,
+    "skills": "Data Analysis, Excel",
+    "address": "Chandigarh, Punjab, India",
+    "twelfth_pass": true,
+    "family_income": 310000.00,
+    "not_working": false
+  },
+  {
+    "name": "Sanjay Mehta",
+    "email": "sanjay.mehta@ineligible.com",
+    "phone": "+91-9000000015",
+    "age": 24,
+    "skills": "Cybersecurity",
+    "address": "Guwahati, Assam, India",
+    "twelfth_pass": false,
+    "family_income": 500000.00,
+    "not_working": false
+  }
+]

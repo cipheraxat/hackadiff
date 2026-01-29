@@ -1,0 +1,222 @@
+[
+  {
+    "name": "Arjun Sharma",
+    "email": "arjun.sharma@tech.com",
+    "phone": "+91-8000000020",
+    "age": 22,
+    "skills": "Python, Machine Learning, Data Science",
+    "address": "Bangalore, Karnataka, India",
+    "twelfth_pass": true,
+    "family_income": 220000.00,
+    "not_working": true
+  },
+  {
+    "name": "Priya Singh",
+    "email": "priya.singh@tech.com",
+    "phone": "+91-8000000021",
+    "age": 21,
+    "skills": "JavaScript, React, Node.js, Full Stack Development",
+    "address": "Delhi, India",
+    "twelfth_pass": true,
+    "family_income": 195000.00,
+    "not_working": true
+  },
+  {
+    "name": "Rohan Kumar",
+    "email": "rohan.kumar@tech.com",
+    "phone": "+91-8000000022",
+    "age": 23,
+    "skills": "Java, Spring Boot, Microservices",
+    "address": "Mumbai, Maharashtra, India",
+    "twelfth_pass": true,
+    "family_income": 240000.00,
+    "not_working": true
+  },
+  {
+    "name": "Ananya Patel",
+    "email": "ananya.patel@tech.com",
+    "phone": "+91-8000000023",
+    "age": 20,
+    "skills": "HTML, CSS, Bootstrap, Frontend Development",
+    "address": "Ahmedabad, Gujarat, India",
+    "twelfth_pass": true,
+    "family_income": 175000.00,
+    "not_working": true
+  },
+  {
+    "name": "Vikram Rao",
+    "email": "vikram.rao@tech.com",
+    "phone": "+91-8000000024",
+    "age": 24,
+    "skills": "SQL, Database Administration, PostgreSQL",
+    "address": "Chennai, Tamil Nadu, India",
+    "twelfth_pass": true,
+    "family_income": 210000.00,
+    "not_working": true
+  },
+  {
+    "name": "Sneha Gupta",
+    "email": "sneha.gupta@tech.com",
+    "phone": "+91-8000000025",
+    "age": 22,
+    "skills": "C++, Data Structures, Algorithms",
+    "address": "Pune, Maharashtra, India",
+    "twelfth_pass": true,
+    "family_income": 190000.00,
+    "not_working": true
+  },
+  {
+    "name": "Karan Jain",
+    "email": "karan.jain@tech.com",
+    "phone": "+91-8000000026",
+    "age": 23,
+    "skills": "DevOps, AWS, Docker, Kubernetes",
+    "address": "Hyderabad, Telangana, India",
+    "twelfth_pass": true,
+    "family_income": 230000.00,
+    "not_working": true
+  },
+  {
+    "name": "Meera Iyer",
+    "email": "meera.iyer@tech.com",
+    "phone": "+91-8000000027",
+    "age": 21,
+    "skills": "iOS Development, Swift, Mobile Apps",
+    "address": "Chennai, Tamil Nadu, India",
+    "twelfth_pass": true,
+    "family_income": 200000.00,
+    "not_working": true
+  },
+  {
+    "name": "Aditya Verma",
+    "email": "aditya.verma@tech.com",
+    "phone": "+91-8000000028",
+    "age": 24,
+    "skills": "Android Development, Kotlin, Firebase",
+    "address": "Jaipur, Rajasthan, India",
+    "twelfth_pass": true,
+    "family_income": 185000.00,
+    "not_working": true
+  },
+  {
+    "name": "Kavya Nair",
+    "email": "kavya.nair@tech.com",
+    "phone": "+91-8000000029",
+    "age": 22,
+    "skills": "Cybersecurity, Ethical Hacking, Network Security",
+    "address": "Kochi, Kerala, India",
+    "twelfth_pass": true,
+    "family_income": 195000.00,
+    "not_working": true
+  },
+  {
+    "name": "Rahul Desai",
+    "email": "rahul.desai@tech.com",
+    "phone": "+91-8000000030",
+    "age": 23,
+    "skills": "Cloud Computing, Azure, Microsoft Technologies",
+    "address": "Surat, Gujarat, India",
+    "twelfth_pass": true,
+    "family_income": 215000.00,
+    "not_working": true
+  },
+  {
+    "name": "Pooja Reddy",
+    "email": "pooja.reddy@tech.com",
+    "phone": "+91-8000000031",
+    "age": 21,
+    "skills": "UI/UX Design, Figma, Adobe Creative Suite",
+    "address": "Hyderabad, Telangana, India",
+    "twelfth_pass": true,
+    "family_income": 180000.00,
+    "not_working": true
+  },
+  {
+    "name": "Siddharth Malhotra",
+    "email": "siddharth.malhotra@tech.com",
+    "phone": "+91-8000000032",
+    "age": 24,
+    "skills": "Blockchain, Solidity, Smart Contracts",
+    "address": "Delhi, India",
+    "twelfth_pass": true,
+    "family_income": 225000.00,
+    "not_working": true
+  },
+  {
+    "name": "Nisha Kapoor",
+    "email": "nisha.kapoor@tech.com",
+    "phone": "+91-8000000033",
+    "age": 22,
+    "skills": "Artificial Intelligence, TensorFlow, Deep Learning",
+    "address": "Bangalore, Karnataka, India",
+    "twelfth_pass": true,
+    "family_income": 235000.00,
+    "not_working": true
+  },
+  {
+    "name": "Amitabh Singh",
+    "email": "amitabh.singh@tech.com",
+    "phone": "+91-8000000034",
+    "age": 23,
+    "skills": "Game Development, Unity, C#",
+    "address": "Lucknow, Uttar Pradesh, India",
+    "twelfth_pass": true,
+    "family_income": 190000.00,
+    "not_working": true
+  },
+  {
+    "name": "Divya Sharma",
+    "email": "divya.sharma@tech.com",
+    "phone": "+91-8000000035",
+    "age": 21,
+    "skills": "Data Analytics, Power BI, Excel",
+    "address": "Indore, Madhya Pradesh, India",
+    "twelfth_pass": true,
+    "family_income": 175000.00,
+    "not_working": true
+  },
+  {
+    "name": "Rakesh Kumar",
+    "email": "rakesh.kumar@tech.com",
+    "phone": "+91-8000000036",
+    "age": 24,
+    "skills": "Embedded Systems, IoT, Raspberry Pi",
+    "address": "Chandigarh, Punjab, India",
+    "twelfth_pass": true,
+    "family_income": 200000.00,
+    "not_working": true
+  },
+  {
+    "name": "Swati Agarwal",
+    "email": "swati.agarwal@tech.com",
+    "phone": "+91-8000000037",
+    "age": 22,
+    "skills": "Quality Assurance, Selenium, Test Automation",
+    "address": "Nagpur, Maharashtra, India",
+    "twelfth_pass": true,
+    "family_income": 185000.00,
+    "not_working": true
+  },
+  {
+    "name": "Vivek Pandey",
+    "email": "vivek.pandey@tech.com",
+    "phone": "+91-8000000038",
+    "age": 23,
+    "skills": "System Administration, Linux, Shell Scripting",
+    "address": "Patna, Bihar, India",
+    "twelfth_pass": true,
+    "family_income": 170000.00,
+    "not_working": true
+  },
+  {
+    "name": "Priyanka Joshi",
+    "email": "priyanka.joshi@tech.com",
+    "phone": "+91-8000000039",
+    "age": 22,
+    "skills": "Digital Marketing, SEO, Social Media",
+    "address": "Bhopal, Madhya Pradesh, India",
+    "twelfth_pass": true,
+    "family_income": 195000.00,
+    "not_working": true
+  }
+]

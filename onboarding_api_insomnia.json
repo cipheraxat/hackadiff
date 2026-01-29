@@ -1,0 +1,284 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2026-01-28T00:00:00.000Z",
+  "__export_source": "insomnia.desktop.app:v2023.5.0",
+  "resources": [
+    {
+      "_id": "wrk_01h1234567890abcdef",
+      "parentId": null,
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "name": "Onboarding API",
+      "description": "API collection for Intelligent Onboarding Automation",
+      "_type": "workspace"
+    },
+    {
+      "_id": "env_01h1234567890abcdef",
+      "parentId": "wrk_01h1234567890abcdef",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "name": "Base Environment",
+      "data": {
+        "base_url": "http://localhost:8000/api"
+      },
+      "_type": "environment"
+    },
+    {
+      "_id": "fld_01h1234567890abcdef1",
+      "parentId": "wrk_01h1234567890abcdef",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "name": "Candidates",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_01h1234567890abcdef2",
+      "parentId": "fld_01h1234567890abcdef1",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/candidates/",
+      "name": "List Candidates",
+      "description": "Get all candidates",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "req_01h1234567890abcdef3",
+      "parentId": "fld_01h1234567890abcdef1",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/candidates/",
+      "name": "Create Candidate",
+      "description": "Create a new candidate",
+      "method": "POST",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"John Doe\",\n  \"age\": 20,\n  \"email\": \"john@example.com\",\n  \"phone\": \"1234567890\",\n  \"address\": \"123 Main St\",\n  \"skills\": \"Python, JavaScript\",\n  \"twelfth_pass\": true,\n  \"family_income\": 250000,\n  \"not_working\": true\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "req_01h1234567890abcdef4",
+      "parentId": "fld_01h1234567890abcdef1",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/candidates/{{ candidate_id }}",
+      "name": "Get Candidate",
+      "description": "Get a specific candidate",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "req_01h1234567890abcdef5",
+      "parentId": "fld_01h1234567890abcdef1",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/candidates/{{ candidate_id }}",
+      "name": "Update Candidate",
+      "description": "Update a candidate",
+      "method": "PUT",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"name\": \"Jane Doe\",\n  \"age\": 21,\n  \"email\": \"jane@example.com\",\n  \"phone\": \"0987654321\",\n  \"address\": \"456 Elm St\",\n  \"skills\": \"Java, SQL\",\n  \"twelfth_pass\": true,\n  \"family_income\": 200000,\n  \"not_working\": true\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "req_01h1234567890abcdef6",
+      "parentId": "fld_01h1234567890abcdef1",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/candidates/{{ candidate_id }}",
+      "name": "Delete Candidate",
+      "description": "Delete a candidate",
+      "method": "DELETE",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "req_01h1234567890abcdef7",
+      "parentId": "fld_01h1234567890abcdef1",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/candidates/{{ candidate_id }}/validate_eligibility/",
+      "name": "Validate Eligibility",
+      "description": "Validate candidate eligibility",
+      "method": "POST",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "req_01h1234567890abcdef8",
+      "parentId": "fld_01h1234567890abcdef1",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/candidates/{{ candidate_id }}/upload_documents/",
+      "name": "Upload Documents",
+      "description": "Upload multiple documents for a candidate",
+      "method": "POST",
+      "body": {
+        "mimeType": "multipart/form-data",
+        "params": [
+          {
+            "name": "aadhar",
+            "fileName": "aadhar_card.pdf",
+            "type": "file"
+          },
+          {
+            "name": "twelfth",
+            "fileName": "twelfth_marksheet.pdf",
+            "type": "file"
+          },
+          {
+            "name": "income",
+            "fileName": "income_certificate.pdf",
+            "type": "file"
+          }
+        ]
+      },
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "fld_01h1234567890abcdef8",
+      "parentId": "wrk_01h1234567890abcdef",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "name": "Documents",
+      "_type": "request_group"
+    },
+    {
+      "_id": "req_01h1234567890abcdef9",
+      "parentId": "fld_01h1234567890abcdef8",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/documents/",
+      "name": "List Documents",
+      "description": "Get all documents",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "req_01h1234567890abcdef10",
+      "parentId": "fld_01h1234567890abcdef8",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/documents/",
+      "name": "Upload Document",
+      "description": "Upload a new document",
+      "method": "POST",
+      "body": {
+        "mimeType": "multipart/form-data",
+        "params": [
+          {
+            "name": "candidate",
+            "value": "{{ candidate_id }}"
+          },
+          {
+            "name": "document_type",
+            "value": "aadhar"
+          },
+          {
+            "name": "file",
+            "fileName": "sample_aadhar.pdf",
+            "type": "file"
+          }
+        ]
+      },
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "req_01h1234567890abcdef11",
+      "parentId": "fld_01h1234567890abcdef8",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/documents/{{ document_id }}",
+      "name": "Get Document",
+      "description": "Get a specific document",
+      "method": "GET",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "req_01h1234567890abcdef12",
+      "parentId": "fld_01h1234567890abcdef8",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/documents/{{ document_id }}",
+      "name": "Update Document",
+      "description": "Update a document",
+      "method": "PUT",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\n  \"candidate\": {{ candidate_id }},\n  \"document_type\": \"Twelfth\",\n  \"verified\": true\n}"
+      },
+      "parameters": [],
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "authentication": {},
+      "_type": "request"
+    },
+    {
+      "_id": "req_01h1234567890abcdef13",
+      "parentId": "fld_01h1234567890abcdef8",
+      "modified": 1706400000000,
+      "created": 1706400000000,
+      "url": "{{ base_url }}/documents/{{ document_id }}",
+      "name": "Delete Document",
+      "description": "Delete a document",
+      "method": "DELETE",
+      "body": {},
+      "parameters": [],
+      "headers": [],
+      "authentication": {},
+      "_type": "request"
+    }
+  ]
+}

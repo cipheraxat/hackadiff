@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../onboarding"
+		},
+		{
+			"path": "../../onboarding_service"
+		},
+		{
+			"path": "../../streamlit_app"
+		}
+	],
+	"settings": {}
+}
