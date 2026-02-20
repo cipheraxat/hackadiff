@@ -75,6 +75,43 @@ This Django-based application automates the onboarding process for MagicBus foun
 - created_at: DateTimeField
 - eligible: BooleanField
 
+##Landing page 
+<img width="1752" height="917" alt="image" src="https://github.com/user-attachments/assets/0cf4fd1e-083e-4de3-b4cf-2a4502b234e2" />
+
+##Candidate page
+<img width="1699" height="906" alt="image" src="https://github.com/user-attachments/assets/17818714-3639-4526-b2f0-62d49f57278f" />
+
+##Leads page 
+<img width="1657" height="910" alt="image" src="https://github.com/user-attachments/assets/413a1000-45b5-4e54-90b1-d3c53a5fd9c4" />
+
+##Batch Selection
+<img width="1627" height="911" alt="image" src="https://github.com/user-attachments/assets/65cb1a02-dece-41cc-aa6b-d50c7c0e5ec9" />
+
+##Add a candidate(Door to door)
+<img width="1666" height="909" alt="image" src="https://github.com/user-attachments/assets/034d4bc2-3211-4016-8854-7a6ea1ec270e" />
+
+##List of documents verified
+<img width="1627" height="900" alt="image" src="https://github.com/user-attachments/assets/7d139345-4ff0-4999-a961-2cdcf42da1e7" />
+
+
+##Document verification(True case)
+<img width="1586" height="915" alt="image" src="https://github.com/user-attachments/assets/ad1ad16e-aa6f-46e2-844a-b07df93ebf29" />
+
+
+##Document verification(false case)
+<img width="1291" height="913" alt="image" src="https://github.com/user-attachments/assets/bf9fbfe1-5322-4052-b60d-f1378ea630aa" />
+
+##Getting leads page
+<img width="1580" height="833" alt="image" src="https://github.com/user-attachments/assets/06e9c3d1-d7d4-46da-b77f-b5e9a79e006e" />
+
+
+
+
+
+
+
+
+
 ### Document Table
 
 - id: Primary Key
